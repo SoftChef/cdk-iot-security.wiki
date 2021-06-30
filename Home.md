@@ -8,4 +8,4 @@
 
 <a href="https://drive.google.com/uc?export=view&id=1FhypbUfpEKEM-ZaPcSn2JLovBGJY2-MI"><img src="https://drive.google.com/uc?export=view&id=1FhypbUfpEKEM-ZaPcSn2JLovBGJY2-MI" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-<a href="https://drive.google.com/uc?export=view&id=1dR6OV7Yd41hRg11oN__gov_7vx681vlK"><img src="https://drive.google.com/uc?export=view&id=1dR6OV7Yd41hRg11oN__gov_7vx681vlK" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=13_NP41k9VOFlZiq8EKyvX3mz2tZfNKc6"><img src="https://drive.google.com/uc?export=view&id=13_NP41k9VOFlZiq8EKyvX3mz2tZfNKc6" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
